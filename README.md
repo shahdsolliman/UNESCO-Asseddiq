@@ -47,13 +47,13 @@ The educational model pairs an AI study coach that gives hints rather than finis
 
 ## Website
 
-The repository includes a self-contained interactive Grade 11 ICT lesson in [`index.html`](./index.html). It covers face detection and recognition, includes a review activity, and presents the school and competition introduction with motion effects.
+The repository includes a self-contained interactive Grade 11 ICT lesson in [`index.html`](./index.html). It covers face detection and recognition, centers lesson and quiz cards, and includes a review activity. Learners can control spoken narration, optional background music, and sound effects independently. The school and competition introduction also uses motion effects.
 
-The browser title, description, theme color, Open Graph and Twitter metadata are configured for the competition entry. The repository also includes a transparent SVG trophy favicon, transparent ICO/PNG fallbacks, and a transparent Apple touch icon generated from the school logo.
+The browser title, description, theme color, Open Graph and Twitter metadata are configured for the competition entry. The repository includes a trophy SVG favicon. Raster image files, including the school and UNESCO logos in `local-images/`, are kept locally and excluded from Git. The deployed page keeps its text branding and hides a logo if its local image file is unavailable.
 
 ### Run locally
 
-Open `index.html` in a modern browser. No build step, package installation, or server is required. The school and UNESCO logo images are embedded in the HTML. Google Fonts are loaded over the internet; system font fallbacks are provided.
+Open `index.html` in a modern browser. No build step, package installation, or server is required. Local logo images are loaded from `local-images/`. Google Fonts are loaded over the internet; system font fallbacks are provided.
 
 ### Publish with GitHub Pages
 

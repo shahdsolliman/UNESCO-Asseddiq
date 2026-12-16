@@ -1,0 +1,10 @@
+# Keep local raster images and icons out of GitHub uploads.
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+*.bmp
+*.ico
+*.heic
+local-images/
