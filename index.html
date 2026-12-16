@@ -24,7 +24,10 @@
 html{scroll-padding-top:env(safe-area-inset-top,0px)}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--tx);font:20px/1.4 "Patrick Hand","Segoe Print","Bradley Hand",cursive;min-height:100vh}
-.app{max-width:900px;margin:0 auto;padding:14px 16px 24px}
+.app{max-width:900px;margin:0 auto;padding:14px 16px 24px}cd /e/00-Assediq/UNESCO-Asseddiq
+git add index.html
+git commit -m "Remove review button"
+git push
 header{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
 h1,h2,h3,.big,.tag,.brand,.ring span,.chip{font-family:Caveat,"Segoe Print",cursive}
 .brand{font-size:20px;color:var(--mu)}
@@ -527,7 +530,6 @@ home();
 </script>
 <style>
 .rtop{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
-#rvb{position:fixed;top:8px;left:8px;z-index:40;font:700 20px Caveat,cursive;border:0;border-radius:99px;padding:6px 18px;background:#e8590c;color:#fff;cursor:pointer}
 #rv{position:fixed;inset:0;z-index:50;background:var(--bg);overflow:auto;padding:14px}
 #rv[hidden]{display:none}
 .rw{max-width:720px;margin:auto;background:var(--sf);border:6px solid #bdb5a0;border-radius:10px;padding:18px;text-align:center}
@@ -581,12 +583,6 @@ if(k<Q.length){const[t,g,q,o,e]=Q[k];frame(t,g,q,mix(o));const b=[...w.querySele
 else if(k===Q.length){let n=0,miss=0;frame('The four steps',S(lm),'Tap the 4 recognition steps in order',mix(steps));w.querySelectorAll('.o').forEach(x=>x.onclick=()=>{if(x.dataset.v===steps[n]){n++;x.disabled=true;x.classList.remove('no');x.classList.add('ok');x.textContent=n+'. '+x.dataset.v;beep(true);if(n===4)done(!miss,'Detect, landmarks, faceprint, match.')}else{miss=1;beep(false);x.classList.remove('no');void x.offsetWidth;x.classList.add('no')}})}
 else{const s=sc===N?3:sc>=5?2:1;w.innerHTML=`<div class="rg">${S(face+box)}</div><h2>${['Good start!','Great job!','Excellent!'][s-1]}</h2><p>You got ${sc} of ${N}.</p><p>Pixels are numbers → detection finds faces → recognition compares faceprints → ask before you scan.</p><button class="n" id="ag">Play again</button> <button class="n" id="rx">Close</button>`;w.querySelector('#ag').onclick=open;w.querySelector('#rx').onclick=()=>v.hidden=true}}
 function open(){k=0;sc=0;v.hidden=false;show()}
-const btn=document.createElement('button');btn.id='rvb';btn.textContent='Review';btn.onclick=()=>{home();open()};
-document.body.appendChild(btn);
-const st=document.querySelector('#stage');
-const syncReviewButton=()=>{btn.hidden=!st.querySelector('#go')};
-syncReviewButton();
-new MutationObserver(()=>{syncReviewButton();if(st.querySelector('h1')?.textContent==='Well done!'&&!st.querySelector('.go')){const b=document.createElement('button');b.className='c p go';b.textContent='Start the review';b.onclick=open;st.querySelector('.ctl').prepend(b)}}).observe(st,{childList:true,subtree:true});
 })();
 </script>
 <style>.rvd i{display:inline-block;width:12px;height:12px;margin:2px;border-radius:50%;background:var(--bd)}
